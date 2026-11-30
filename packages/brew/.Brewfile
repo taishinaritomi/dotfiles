@@ -46,6 +46,8 @@ cask "claude"
 cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Plugin-based AI agent desktop application
+cask "deepseek-harness"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
@@ -84,6 +86,7 @@ cask "tableplus"
 cask "visual-studio-code"
 # Multiplayer code editor
 cask "zed"
+mas "Xcode", id: 497799835
 vscode "bierner.markdown-preview-github-styles"
 vscode "biomejs.biome"
 vscode "bradlc.vscode-tailwindcss"
