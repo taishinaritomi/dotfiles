@@ -10,6 +10,8 @@ brew "gh"
 brew "git"
 # Agent multiplexer that lives in your terminal
 brew "herdr"
+# Run local Kubernetes cluster in Docker
+brew "kind"
 # Simple terminal UI for git commands
 brew "lazygit"
 # LLM inference in C/C++
@@ -28,6 +30,8 @@ brew "starship"
 brew "stow"
 # Command-line tool for Stripe
 brew "stripe-cli"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Image processing library
 brew "vips"
 # Generate your Xcode project from a spec file and your folder structure
@@ -56,7 +60,9 @@ cask "docker-desktop"
 cask "epic-games"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -82,6 +88,8 @@ cask "realforce"
 cask "sf-symbols"
 # Native GUI tool for relational databases
 cask "tableplus"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Open-source code editor
 cask "visual-studio-code"
 # Multiplayer code editor
@@ -92,7 +100,6 @@ vscode "biomejs.biome"
 vscode "bradlc.vscode-tailwindcss"
 vscode "catppuccin.catppuccin-vsc-icons"
 vscode "docker.docker"
-vscode "eamodio.gitlens"
 vscode "expo.vscode-expo-tools"
 vscode "github.github-vscode-theme"
 vscode "github.vscode-github-actions"
@@ -103,8 +110,6 @@ vscode "ms-azuretools.vscode-containers"
 vscode "ms-azuretools.vscode-docker"
 vscode "ms-ceintl.vscode-language-pack-ja"
 vscode "oderwat.indent-rainbow"
-vscode "openai.chatgpt"
-vscode "openai.codex-audio"
 vscode "prisma.prisma"
 vscode "redhat.vscode-yaml"
 vscode "rust-lang.rust-analyzer"
@@ -112,4 +117,3 @@ vscode "streetsidesoftware.code-spell-checker"
 vscode "tamasfe.even-better-toml"
 vscode "vitest.explorer"
 vscode "wix.vscode-import-cost"
-npm "corepack"
