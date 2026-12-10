@@ -88,6 +88,8 @@ cask "realforce"
 cask "sf-symbols"
 # Native GUI tool for relational databases
 cask "tableplus"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Open-source code editor
 cask "visual-studio-code"
 # Multiplayer code editor
